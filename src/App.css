@@ -1,0 +1,142 @@
+#root {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 100dvh;
+}
+.site-nav__list > li {
+  list-style: none;
+}
+.storage-notice {
+  margin-block: 20px;
+  padding: 16px;
+  border: 1px solid #87967c;
+  border-radius: 8px;
+  background: var(--color-surface);
+  font-size: 13px;
+}
+.loading-state {
+  padding-block: 24px;
+}
+.loading-state > p {
+  margin-bottom: 20px;
+  color: var(--color-muted);
+  font-size: 14px;
+}
+.skeleton-card {
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 9px;
+}
+.skeleton {
+  border-radius: 6px;
+  background: linear-gradient(90deg, #e8ebdf 25%, #f5f6ef 50%, #e8ebdf 75%);
+  background-size: 200% 100%;
+  animation: skeleton-flow 1.5s ease-in-out infinite;
+}
+.skeleton-picture {
+  height: 220px;
+  margin-bottom: 20px;
+}
+.skeleton-line {
+  height: 16px;
+  margin-top: 12px;
+}
+.skeleton-line:last-child {
+  width: 65%;
+}
+@keyframes skeleton-flow {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
+.error-state {
+  margin-block: 24px;
+  padding: 26px;
+  border: 1px solid #a47760;
+  border-radius: 10px;
+  background: #fff4ed;
+}
+.error-state h2 {
+  font-size: 28px;
+}
+.error-state p {
+  margin-block: 16px 24px;
+  font-size: 14px;
+}
+.product-back {
+  display: inline-block;
+  margin-bottom: 24px;
+}
+.product-detail__table .data-table caption {
+  padding-inline: 16px;
+}
+.order-form__field select {
+  margin-bottom: 20px;
+}
+.delivery-options {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  margin: 20px 0;
+}
+.delivery-options legend {
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+.error-link {
+  display: inline-block;
+  padding: 3px 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.draft-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding-block: 12px;
+  font-size: 13px;
+}
+.draft-option input {
+  margin-top: 4px;
+}
+.form-success {
+  outline-offset: 5px;
+}
+.cart-layout h2 {
+  overflow-wrap: anywhere;
+}
+.cart-item__body {
+  width: 100%;
+}
+.empty-state .button + .button {
+  margin-left: 12px;
+}
+form[aria-busy="true"] {
+  cursor: progress;
+}
+@media (min-width: 1152px) {
+  .site-nav__favorites {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+  }
+}
